@@ -18,13 +18,3 @@
 | 앱·웹 | Kotlin, Jetpack Compose, React, Next.js, TypeScript |
 | 데이터·AI | Python, Pandas, scikit-learn |
 | 도구 | Git, Docker, GitHub Actions |
-
-## 수업·동아리 과제
-
-동아리 프로젝트는 [KHUDA](https://github.com/takjh2000/KHUDA) 저장소에 모아 두었고, 수업 과제는 보관해 둔 저장소입니다.
-
-- [MAX_HEAP_Project](https://github.com/takjh2000/MAX_HEAP_Project): Max Heap 우선순위 큐로 구현한 KBO 신인 드래프트 지명 시뮬레이터
-- [Cpp_project](https://github.com/takjh2000/Cpp_project): 추상 클래스로 구현한 여행사 패키지 프로그램
-- [Linux_1st-semester_project](https://github.com/takjh2000/Linux_1st-semester_project): Linux에서 컴퓨터 비전·AI 오픈소스를 주차별로 실습한 기록
-- [KHUDA/8th-toy](https://github.com/takjh2000/KHUDA/tree/main/8th-toy): 따릉이 데이터로 자전거 상태를 예측하는 머신러닝 모델
-- [KHUDA/8th-datathon](https://github.com/takjh2000/KHUDA/tree/main/8th-datathon): 연령별 영양 격차를 바탕으로 맞춤 식단을 최적화하는 웹 서비스
